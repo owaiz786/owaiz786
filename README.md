@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/galaxy.svg" alt="Mohammad Oweis" width="100%"/>
+<img src="https://raw.githubusercontent.com/owaiz786/owaiz786/main/black-hole.svg" alt="Mohammad Oweis" width="100%"/>
 
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-owaiz786.github.io-7c3aed?style=for-the-badge&logo=githubpages&logoColor=white)](https://owaiz786.github.io/)
