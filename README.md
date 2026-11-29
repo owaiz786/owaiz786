@@ -1,8 +1,7 @@
 <div align="center">
 
-<img src="assets/galaxy.svg" alt="Mohammad Oweis - Embedded, Machine Learning, Full-Stack" width="100%"/>
+<img src="assets/galaxy.svg" alt="Mohammad Oweis" width="100%"/>
 
-### From silicon to spikes to servers.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-owaiz786.github.io-7c3aed?style=for-the-badge&logo=githubpages&logoColor=white)](https://owaiz786.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohammad%20Oweis-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammad-oweis-90a110289)
